@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="ru"><head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Электронная школа</title>
+		<link rel="stylesheet" href="css/esia_47.css">
+		<link rel="manifest" href="manifest.webmanifest">
+		<link rel="icon" href="images/favicon.ico" sizes="any">
+
+		<link rel="shortcut icon" href="images/shortcut-icon.png">
+		<link rel="apple-touch-icon" href="images/shortcut-icon.png">
+	</head>
+	<body>
+		<header>
+			<div class="container">
+				<div class="header__wrp">
+					<img class="state-logo" src="images/lenobl.png" alt="logo">
+					<div class="header-text__block">
+						<div class="top">цифровая образовательная среда</div>
+						<div class="bottom">
+							<span>Подсистемы "Электронная&nbsp;школа", "Электронный детский&nbsp;сад", "Организация дополнительного&nbsp;образования"</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+		<main>
+			<section class="container">
+				<div class="esia__logo"></div>
+			</section>
+
+			<section class="container">
+				<h1 class="title">Войти в&nbsp;ГИС "Современное образование Ленинградской области"</h1>
+				<ul class="btn__list">
+					<li class="btn__link">
+						<button class="btn btn--blue" data-href="/webapi/sso/esa/login?esia_permissions=1&amp;esia_role=2">
+							<div class="btn__logo-wrp">
+								<svg class="svg" width="16" height="18" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg">
+									<polygon points="7,0 13.23,3.5 13.23,10.5 7,14 0.77,10.5 0.77,3.5" fill="none" stroke="white" stroke-width="1.5"></polygon>
+								</svg>
+							</div>
+							<p>Вход для&nbsp;родителей</p>
+						</button>
+					</li>
+					<li class="btn__link">
+						<button class="btn btn--darkBlue" data-href="/webapi/sso/esa/login?esia_permissions=1&amp;esia_role=1">
+							<div class="btn__logo-wrp">
+								<svg class="svg" width="16" height="18" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg">
+									<polygon points="7,0 13.23,3.5 13.23,10.5 7,14 0.77,10.5 0.77,3.5" fill="none" stroke="white" stroke-width="1.5"></polygon>
+								</svg>
+							</div>
+							<p>Вход для&nbsp;учащихся</p>
+						</button>
+					</li>
+					<li class="btn__link">
+						<button class="btn btn--red" data-href="/webapi/sso/esa/login?esia_role=3">
+							<div class="btn__logo-wrp">
+								<svg class="svg" width="16" height="18" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg">
+									<polygon points="7,0 13.23,3.5 13.23,10.5 7,14 0.77,10.5 0.77,3.5" fill="none" stroke="white" stroke-width="1.5"></polygon>
+								</svg>
+							</div>
+							<p>Вход для&nbsp;сотрудников</p>
+						</button>
+					</li>
+				</ul>
+			</section>
+
+			<section class="container-mini content">
+				<p class="text">Для входа необходима подтвержденная учетная запись госуслуг. Ее можно оформить в&nbsp;
+					<a class="link" href="https://esia.gosuslugi.ru/public/ra?fts=reg" target="_blank">ближайшем</a> центре обслуживания пользователей.</p>
+				<!-- <p class="text">Ученикам до 14 лет можно <a class="link" href="/authorize">войти</a> через логин и пароль, выданные в школе.</p> -->
+
+				<div class="pdf_container" id="buttonPdf">
+					<div class="pdf" href="./vendor/startpage/files/instruction.PDF" target="_blank">
+						<div class="ico"></div>
+	
+	
+						<div class="pdf-text">
+							Инструкция по входу <span>1246 кб</span><br>
+							<a href="extras/print/instruction_for_parents.pdf" target="_blank" download="">Скачать файл </a>
+							<a href="extras/print/print.html" target="_blank">Распечатать файл</a>
+						</div>
+	
+					</div>
+				</div>
+			</section>
+		</main>
+		<script src="js/main-screen.js"></script>
+	
+</body></html>
